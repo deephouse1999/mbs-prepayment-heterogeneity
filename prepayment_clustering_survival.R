@@ -370,7 +370,7 @@ tormd_mean_stats <-
   summarize(mean=mean(value, na.rm=T),
             median=median(value,na.rm=T),
             u25=quantile(value,probs=0.25),
-            u75=quantile(value,probs=0.55)) 
+            u75=quantile(value,probs=0.75)) 
 
 
 #2 clustering ----
